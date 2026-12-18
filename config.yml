@@ -1,1 +1,21 @@
+token: "REPLACE_WITH_ENV_OR_TOKEN"
+url: "https://lichess.org/"
 
+engine:
+  dir: "./engines/"
+  name: "stockfish"
+  protocol: "uci"
+
+challenge:
+  concurrency: 1
+  accept_bot: false
+  only_bot: false
+  rated:
+    - casual
+    - rated
+  variants:
+    - standard
+  time_controls:
+    - blitz
+    - rapid
+    - classical
